@@ -1,0 +1,6 @@
+{
+  "name": "paotui-common",
+  "version": "1.0.0",
+  "description": "同城跑腿原型 - 云函数公共模块（地理计算 / 鉴权 / 计价）",
+  "main": "index.js"
+}

@@ -1,0 +1,18 @@
+[
+  {
+    "_id": "cp_001",
+    "orderId": "o_003",
+    "orderNo": "PT261109100003",
+    "userId": "u_1002",
+    "userPhone": "13800000002",
+    "riderId": "r_001",
+    "riderName": "王强",
+    "type": "物品损坏",
+    "content": "鲜花送到时包装被挤压，有两支折断。",
+    "images": [],
+    "status": "pending",
+    "reply": "",
+    "createdAt": 1794268800000,
+    "handledAt": 0
+  }
+]

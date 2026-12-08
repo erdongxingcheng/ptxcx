@@ -1,0 +1,33 @@
+{
+  "bsonType": "object",
+  "required": ["userId", "name", "phone"],
+  "permission": {
+    "read": false,
+    "create": false,
+    "update": false,
+    "delete": false
+  },
+  "properties": {
+    "_id": { "description": "骑手 ID" },
+    "userId": { "bsonType": "string", "description": "关联 users._id" },
+    "name": { "bsonType": "string", "description": "真实姓名" },
+    "phone": { "bsonType": "string", "description": "联系电话" },
+    "idCard": { "bsonType": "string", "description": "身份证号（原型仅做格式校验）" },
+    "photo": { "bsonType": "string", "description": "本人照片" },
+    "auditStatus": { "bsonType": "string", "description": "pending 待审核 / approved 已通过 / rejected 已驳回" },
+    "auditRemark": { "bsonType": "string", "description": "审核备注" },
+    "auditedAt": { "bsonType": "timestamp", "description": "审核时间" },
+    "online": { "bsonType": "bool", "description": "上线状态；false 时不参与派单" },
+    "radius": { "bsonType": "double", "description": "自定义接单半径 km（与平台半径取较小值）" },
+    "lat": { "bsonType": "double", "description": "当前纬度（30s 上报）" },
+    "lng": { "bsonType": "double", "description": "当前经度（30s 上报）" },
+    "locationUpdatedAt": { "bsonType": "timestamp", "description": "位置更新时间；超过 5 分钟视为失联" },
+    "totalIncome": { "bsonType": "double", "description": "累计收入" },
+    "balance": { "bsonType": "double", "description": "可提现余额" },
+    "rating": { "bsonType": "double", "description": "评分" },
+    "reviewCount": { "bsonType": "int", "description": "评价数" },
+    "orderCount": { "bsonType": "int", "description": "完成单量" },
+    "penaltyLog": { "bsonType": "array", "description": "奖惩记录" },
+    "createdAt": { "bsonType": "timestamp", "description": "注册时间" }
+  }
+}

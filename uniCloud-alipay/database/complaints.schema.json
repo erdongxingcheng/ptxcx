@@ -1,0 +1,26 @@
+{
+  "bsonType": "object",
+  "required": ["orderId", "userId", "content"],
+  "permission": {
+    "read": false,
+    "create": false,
+    "update": false,
+    "delete": false
+  },
+  "properties": {
+    "_id": { "description": "工单 ID" },
+    "orderId": { "bsonType": "string", "description": "关联订单" },
+    "orderNo": { "bsonType": "string", "description": "订单号快照" },
+    "userId": { "bsonType": "string", "description": "投诉用户" },
+    "userPhone": { "bsonType": "string", "description": "用户手机号" },
+    "riderId": { "bsonType": "string", "description": "被投诉骑手" },
+    "riderName": { "bsonType": "string", "description": "骑手姓名" },
+    "type": { "bsonType": "string", "description": "投诉类型" },
+    "content": { "bsonType": "string", "description": "投诉内容" },
+    "images": { "bsonType": "array", "description": "图片列表" },
+    "status": { "bsonType": "string", "description": "pending 待处理 / done 已处理" },
+    "reply": { "bsonType": "string", "description": "处理说明" },
+    "createdAt": { "bsonType": "timestamp", "description": "提交时间" },
+    "handledAt": { "bsonType": "timestamp", "description": "处理时间" }
+  }
+}

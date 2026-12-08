@@ -1,0 +1,13 @@
+[
+  {
+    "_id": "w_001",
+    "riderId": "r_001",
+    "userId": "u_r1",
+    "orderId": "o_003",
+    "orderNo": "PT261109100003",
+    "type": "income",
+    "amount": 5,
+    "remark": "订单 PT261109100003 配送收入",
+    "createdAt": 1794184000000
+  }
+]

@@ -1,0 +1,192 @@
+{
+  "easycom": {
+    "autoscan": true,
+    "custom": {}
+  },
+  "pages": [
+    {
+      "path": "pages/index/index",
+      "style": {
+        "navigationBarTitleText": "同城跑腿",
+        "enablePullDownRefresh": false
+      }
+    },
+    {
+      "path": "pages/order/list",
+      "style": {
+        "navigationBarTitleText": "订单中心"
+      }
+    },
+    {
+      "path": "pages/mine/index",
+      "style": {
+        "navigationBarTitleText": "我的"
+      }
+    },
+    {
+      "path": "pages/login/login",
+      "style": {
+        "navigationBarTitleText": "登录"
+      }
+    },
+    {
+      "path": "pages/order/create",
+      "style": {
+        "navigationBarTitleText": "下单"
+      }
+    },
+    {
+      "path": "pages/order/pay",
+      "style": {
+        "navigationBarTitleText": "收银台"
+      }
+    },
+    {
+      "path": "pages/order/detail",
+      "style": {
+        "navigationBarTitleText": "订单详情"
+      }
+    },
+    {
+      "path": "pages/order/chat",
+      "style": {
+        "navigationBarTitleText": "联系骑手"
+      }
+    },
+    {
+      "path": "pages/order/call",
+      "style": {
+        "navigationBarTitleText": "语音通话"
+      }
+    },
+    {
+      "path": "pages/order/review",
+      "style": {
+        "navigationBarTitleText": "评价"
+      }
+    },
+    {
+      "path": "pages/complaint/create",
+      "style": {
+        "navigationBarTitleText": "投诉"
+      }
+    },
+    {
+      "path": "pages/picker/place",
+      "style": {
+        "navigationBarTitleText": "选择地址"
+      }
+    },
+    {
+      "path": "pages/rider/home",
+      "style": {
+        "navigationBarTitleText": "骑手工作台"
+      }
+    },
+    {
+      "path": "pages/rider/register",
+      "style": {
+        "navigationBarTitleText": "骑手注册"
+      }
+    },
+    {
+      "path": "pages/rider/hall",
+      "style": {
+        "navigationBarTitleText": "订单大厅",
+        "enablePullDownRefresh": true
+      }
+    },
+    {
+      "path": "pages/rider/order",
+      "style": {
+        "navigationBarTitleText": "配送详情"
+      }
+    },
+    {
+      "path": "pages/rider/wallet",
+      "style": {
+        "navigationBarTitleText": "骑手钱包"
+      }
+    },
+    {
+      "path": "pages/rider/nav",
+      "style": {
+        "navigationBarTitleText": "导航"
+      }
+    },
+    {
+      "path": "pages/admin/login",
+      "style": {
+        "navigationBarTitleText": "管理后台登录"
+      }
+    },
+    {
+      "path": "pages/admin/index",
+      "style": {
+        "navigationBarTitleText": "数据看板"
+      }
+    },
+    {
+      "path": "pages/admin/users",
+      "style": {
+        "navigationBarTitleText": "用户管理"
+      }
+    },
+    {
+      "path": "pages/admin/riders",
+      "style": {
+        "navigationBarTitleText": "骑手管理"
+      }
+    },
+    {
+      "path": "pages/admin/config",
+      "style": {
+        "navigationBarTitleText": "区域与计价配置"
+      }
+    },
+    {
+      "path": "pages/admin/orders",
+      "style": {
+        "navigationBarTitleText": "订单管理"
+      }
+    },
+    {
+      "path": "pages/admin/complaints",
+      "style": {
+        "navigationBarTitleText": "售后工单"
+      }
+    }
+  ],
+  "globalStyle": {
+    "navigationBarTextStyle": "white",
+    "navigationBarTitleText": "同城跑腿",
+    "navigationBarBackgroundColor": "#2b6cff",
+    "backgroundColor": "#f5f7fb"
+  },
+  "tabBar": {
+    "color": "#8a94a6",
+    "selectedColor": "#2b6cff",
+    "backgroundColor": "#ffffff",
+    "borderStyle": "black",
+    "list": [
+      {
+        "pagePath": "pages/index/index",
+        "text": "首页",
+        "iconPath": "static/tabbar/home.png",
+        "selectedIconPath": "static/tabbar/home-on.png"
+      },
+      {
+        "pagePath": "pages/order/list",
+        "text": "订单",
+        "iconPath": "static/tabbar/order.png",
+        "selectedIconPath": "static/tabbar/order-on.png"
+      },
+      {
+        "pagePath": "pages/mine/index",
+        "text": "我的",
+        "iconPath": "static/tabbar/mine.png",
+        "selectedIconPath": "static/tabbar/mine-on.png"
+      }
+    ]
+  }
+}

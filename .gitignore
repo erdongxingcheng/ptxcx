@@ -1,0 +1,21 @@
+# ===== 编译产物（HBuilderX 运行/发行生成，不需要提交）=====
+/unpackage/
+
+# ===== 本机 IDE 与云空间关联配置 =====
+/.hbuilderx/
+
+# ===== 本地私人文件，绝对不要上传 =====
+/账号密码/
+/.workbuddy/
+
+# ===== 依赖与系统文件 =====
+node_modules/
+.DS_Store
+Thumbs.db
+desktop.ini
+*.log
+.tmp_*
+
+# ===== 编辑器临时文件 =====
+*.swp
+*~

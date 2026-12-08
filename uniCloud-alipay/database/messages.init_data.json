@@ -1,0 +1,18 @@
+[
+  {
+    "_id": "m_001",
+    "orderId": "o_003",
+    "from": "user",
+    "fromName": "李同学",
+    "content": "师傅您好，鲜花麻烦轻放，谢谢！",
+    "createdAt": 1794182500000
+  },
+  {
+    "_id": "m_002",
+    "orderId": "o_003",
+    "from": "rider",
+    "fromName": "王强",
+    "content": "好的，我已经到取件点了。",
+    "createdAt": 1794182600000
+  }
+]

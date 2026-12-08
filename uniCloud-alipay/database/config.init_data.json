@@ -1,0 +1,15 @@
+[
+  {
+    "_id": "platform",
+    "defaultRadius": 3,
+    "maxDistance": 10,
+    "startFee": 5,
+    "includeKm": 2,
+    "pricePerKm": 1.5,
+    "urgentFee": 3,
+    "city": "北京",
+    "amapKey": "",
+    "servicePhone": "400-000-0000",
+    "updatedAt": 1794268800000
+  }
+]

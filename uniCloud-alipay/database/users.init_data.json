@@ -1,0 +1,80 @@
+[
+  {
+    "_id": "u_admin",
+    "phone": "13800000000",
+    "nickname": "admin",
+    "password": "admin123",
+    "isAdmin": true,
+    "roles": [
+      "admin"
+    ],
+    "balance": 0,
+    "status": 1,
+    "createdAt": 1794268800000
+  },
+  {
+    "_id": "u_1001",
+    "phone": "13800000001",
+    "nickname": "张同学",
+    "avatar": "",
+    "roles": [
+      "user"
+    ],
+    "balance": 100,
+    "isAdmin": false,
+    "status": 1,
+    "createdAt": 1794268800000
+  },
+  {
+    "_id": "u_1002",
+    "phone": "13800000002",
+    "nickname": "李同学",
+    "avatar": "",
+    "roles": [
+      "user"
+    ],
+    "balance": 58.5,
+    "isAdmin": false,
+    "status": 1,
+    "createdAt": 1794268800000
+  },
+  {
+    "_id": "u_r1",
+    "phone": "13900000001",
+    "nickname": "王强",
+    "roles": [
+      "user",
+      "rider"
+    ],
+    "balance": 50,
+    "isAdmin": false,
+    "status": 1,
+    "createdAt": 1794268800000
+  },
+  {
+    "_id": "u_r2",
+    "phone": "13900000002",
+    "nickname": "刘明",
+    "roles": [
+      "user",
+      "rider"
+    ],
+    "balance": 50,
+    "isAdmin": false,
+    "status": 1,
+    "createdAt": 1794268800000
+  },
+  {
+    "_id": "u_r3",
+    "phone": "13900000003",
+    "nickname": "赵磊",
+    "roles": [
+      "user",
+      "rider"
+    ],
+    "balance": 50,
+    "isAdmin": false,
+    "status": 1,
+    "createdAt": 1794268800000
+  }
+]

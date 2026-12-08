@@ -1,0 +1,24 @@
+{
+  "bsonType": "object",
+  "permission": {
+    "read": false,
+    "create": false,
+    "update": false,
+    "delete": false
+  },
+  "properties": {
+    "_id": { "description": "固定为 platform（单条配置）" },
+    "defaultRadius": { "bsonType": "double", "description": "平台默认接单半径 km（围栏半径上限）" },
+    "maxDistance": { "bsonType": "double", "description": "订单最大配送里程 km（下单校验）" },
+    "startFee": { "bsonType": "double", "description": "起步价" },
+    "includeKm": { "bsonType": "double", "description": "起步价包含里程 km" },
+    "pricePerKm": { "bsonType": "double", "description": "超出里程每公里单价" },
+    "urgentFee": { "bsonType": "double", "description": "加急加价" },
+    "city": { "bsonType": "string", "description": "默认城市（高德搜索用）" },
+    "amapKey": { "bsonType": "string", "description": "高德 Web 服务 key，留空则使用内置演示地点" },
+    "servicePhone": { "bsonType": "string", "description": "客服电话" },
+    "realCallEnabled": { "bsonType": "bool", "description": "是否允许真实电话（默认 false，开启后通话页可拨对方注册手机号）" },
+    "realCallPhone": { "bsonType": "string", "description": "统一转接号（可选，留空则拨对方注册手机号）" },
+    "updatedAt": { "bsonType": "timestamp", "description": "更新时间" }
+  }
+}

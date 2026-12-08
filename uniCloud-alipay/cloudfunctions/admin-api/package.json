@@ -1,0 +1,8 @@
+{
+  "name": "admin-api",
+  "version": "1.0.0",
+  "main": "index.js",
+  "dependencies": {
+    "paotui-common": "file:../common/paotui-common"
+  }
+}

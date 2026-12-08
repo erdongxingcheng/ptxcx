@@ -1,0 +1,27 @@
+{
+  "bsonType": "object",
+  "required": ["orderId", "callerId", "calleeId", "status"],
+  "permission": {
+    "read": false,
+    "create": false,
+    "update": false,
+    "delete": false
+  },
+  "properties": {
+    "_id": { "description": "通话记录 ID" },
+    "orderId": { "bsonType": "string", "description": "关联订单" },
+    "orderNo": { "bsonType": "string", "description": "订单号快照" },
+    "callerRole": { "bsonType": "string", "description": "主叫角色 user / rider" },
+    "callerId": { "bsonType": "string", "description": "主叫 users._id（注意不是 riders._id）" },
+    "callerName": { "bsonType": "string", "description": "主叫姓名快照" },
+    "calleeRole": { "bsonType": "string", "description": "被叫角色 user / rider" },
+    "calleeId": { "bsonType": "string", "description": "被叫 users._id" },
+    "calleeName": { "bsonType": "string", "description": "被叫姓名快照" },
+    "status": { "bsonType": "string", "description": "ringing 振铃 / connected 通话中 / ended 已挂断 / missed 未接 / rejected 已拒接" },
+    "mode": { "bsonType": "string", "description": "demo 演示通话 / real 调起系统拨号盘" },
+    "createdAt": { "bsonType": "timestamp", "description": "发起时间" },
+    "connectedAt": { "bsonType": "timestamp", "description": "接通时间（时长基准，后端计算）" },
+    "endedAt": { "bsonType": "timestamp", "description": "结束时间" },
+    "duration": { "bsonType": "int", "description": "通话时长（秒，由 endedAt - connectedAt 计算）" }
+  }
+}

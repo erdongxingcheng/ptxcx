@@ -1,0 +1,50 @@
+{
+  "bsonType": "object",
+  "required": ["orderNo", "userId", "pickup", "delivery", "status"],
+  "permission": {
+    "read": false,
+    "create": false,
+    "update": false,
+    "delete": false
+  },
+  "properties": {
+    "_id": { "description": "订单 ID" },
+    "orderNo": { "bsonType": "string", "description": "订单号" },
+    "userId": { "bsonType": "string", "description": "下单用户 ID" },
+    "userPhone": { "bsonType": "string", "description": "下单手机号" },
+    "userName": { "bsonType": "string", "description": "下单人昵称" },
+    "type": { "bsonType": "string", "description": "send 帮我送 / buy 帮我买" },
+    "pickup": { "bsonType": "object", "description": "取件地址 { name, address, lat, lng }" },
+    "delivery": { "bsonType": "object", "description": "收货地址 { name, address, lat, lng }" },
+    "distance": { "bsonType": "double", "description": "取件点→收货点 距离 km（计费依据）" },
+    "itemType": { "bsonType": "string", "description": "物品类型" },
+    "goodsDesc": { "bsonType": "string", "description": "帮我买：代购内容" },
+    "remark": { "bsonType": "string", "description": "备注" },
+    "urgent": { "bsonType": "bool", "description": "是否加急" },
+    "fee": { "bsonType": "object", "description": "计价明细 { start, distance, urgent, total }" },
+    "status": {
+      "bsonType": "string",
+      "description": "pending_pay 待支付 / pending 待接单 / accepted 已接单 / picked 已取件 / completed 已完成 / cancelled 已取消"
+    },
+    "riderId": { "bsonType": "string", "description": "接单骑手 ID" },
+    "riderName": { "bsonType": "string", "description": "骑手姓名快照" },
+    "riderPhone": { "bsonType": "string", "description": "骑手电话快照" },
+    "grabDistance": { "bsonType": "double", "description": "抢单/派单时骑手到取件点距离，便于后台核查围栏是否生效" },
+    "assignedBy": { "bsonType": "string", "description": "admin 表示后台手动派单" },
+    "pickupCode": { "bsonType": "string", "description": "取件码" },
+    "deliveryCode": { "bsonType": "string", "description": "送达码" },
+    "pickupPhoto": { "bsonType": "string", "description": "取件凭证照片" },
+    "track": { "bsonType": "array", "description": "骑手轨迹点 [{lat,lng,ts}]" },
+    "review": { "bsonType": "object", "description": "评价 { stars, content, at }" },
+    "complained": { "bsonType": "bool", "description": "是否有投诉工单" },
+    "cancelReason": { "bsonType": "string", "description": "取消原因" },
+    "cancelledBy": { "bsonType": "string", "description": "user / rider / admin" },
+    "createdAt": { "bsonType": "timestamp", "description": "下单时间" },
+    "paidAt": { "bsonType": "timestamp", "description": "支付时间" },
+    "acceptedAt": { "bsonType": "timestamp", "description": "接单时间" },
+    "arrivedAt": { "bsonType": "timestamp", "description": "到达取件点时间" },
+    "pickedAt": { "bsonType": "timestamp", "description": "取件时间" },
+    "completedAt": { "bsonType": "timestamp", "description": "完成时间" },
+    "cancelledAt": { "bsonType": "timestamp", "description": "取消时间" }
+  }
+}

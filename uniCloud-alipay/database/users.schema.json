@@ -1,0 +1,25 @@
+{
+  "bsonType": "object",
+  "required": ["phone"],
+  "permission": {
+    "read": false,
+    "create": false,
+    "update": false,
+    "delete": false
+  },
+  "properties": {
+    "_id": { "description": "用户 ID" },
+    "phone": { "bsonType": "string", "description": "手机号，全局唯一标识（同一手机号 H5 / 小程序共用数据）" },
+    "callPhone": { "bsonType": "string", "description": "自定义联系电话（订单通话时对方拨打此号，留空用登录手机号）" },
+    "nickname": { "bsonType": "string", "description": "昵称" },
+    "avatar": { "bsonType": "string", "description": "头像" },
+    "password": { "bsonType": "string", "description": "仅管理员账号使用（原型明文，勿用于生产）" },
+    "roles": { "bsonType": "array", "description": "角色：user / rider / admin" },
+    "balance": { "bsonType": "double", "description": "模拟余额" },
+    "isAdmin": { "bsonType": "bool", "description": "是否管理员" },
+    "status": { "bsonType": "int", "description": "1 正常 / 0 冻结" },
+    "token": { "bsonType": "string", "description": "登录态 token（原型简化方案）" },
+    "createdAt": { "bsonType": "timestamp", "description": "注册时间" },
+    "lastLoginAt": { "bsonType": "timestamp", "description": "最近登录时间" }
+  }
+}

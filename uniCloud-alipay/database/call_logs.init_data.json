@@ -1,0 +1,36 @@
+[
+  {
+    "_id": "c_001",
+    "orderId": "o_003",
+    "orderNo": "PT261109100003",
+    "callerRole": "rider",
+    "callerId": "u_r1",
+    "callerName": "王强",
+    "calleeRole": "user",
+    "calleeId": "u_1002",
+    "calleeName": "李同学",
+    "status": "ended",
+    "mode": "demo",
+    "createdAt": 1794183100000,
+    "connectedAt": 1794183106000,
+    "endedAt": 1794183152000,
+    "duration": 46
+  },
+  {
+    "_id": "c_002",
+    "orderId": "o_003",
+    "orderNo": "PT261109100003",
+    "callerRole": "user",
+    "callerId": "u_1002",
+    "callerName": "李同学",
+    "calleeRole": "rider",
+    "calleeId": "u_r1",
+    "calleeName": "王强",
+    "status": "missed",
+    "mode": "demo",
+    "createdAt": 1794183300000,
+    "connectedAt": 0,
+    "endedAt": 1794183360000,
+    "duration": 0
+  }
+]
